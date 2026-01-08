@@ -1,0 +1,2 @@
+//Previous loss is used to help compute lost change, which helps update learning rate.
+3.367

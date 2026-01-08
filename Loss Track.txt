@@ -1,0 +1,1252 @@
+ //Loss or cost of training NN
+ //Generate when mismatch between occurs between true label and predicted label 
+ Epoch 1, Image 5000, Loss 3.395150154945334 :
+ Epoch 1, Image 10000, Loss 3.3679 :
+ Epoch 1, Image 20000, Loss 3.3684 :
+ Epoch 2.0, Image 40000, Loss 3.3601 :
+ Epoch 2.0, Image 50000, Loss 3.3689 :
+ Epoch 3.0, Image 60000, Loss 3.3682 :
+ Epoch 3.0, Image 70000, Loss 3.3682 :
+ Epoch 4.0, Image 80000, Loss 3.3678 :
+ Epoch 4.0, Image 90000, Loss 3.3682 :
+ Epoch 5.0, Image 100000, Loss 3.3682 :
+ Epoch 4.0, Image 103700, Loss 3.3685 :
+ Epoch 4.0, Image 103800, Loss 3.3638 :
+ Epoch 4.0, Image 103900, Loss 3.365 :
+ Epoch 4.0, Image 104000, Loss 3.3659 :
+ Epoch 4.0, Image 104100, Loss 3.3667 :
+ Epoch 4.0, Image 104200, Loss 3.3661 :
+ Epoch 4.0, Image 104300, Loss 3.3648 :
+ Epoch 4.0, Image 104400, Loss 3.3654 :
+ Epoch 4.0, Image 104500, Loss 3.3666 :
+ Epoch 4.0, Image 104600, Loss 3.3666 :
+ Epoch 4.0, Image 104700, Loss 3.3668 :
+ Epoch 4.0, Image 104800, Loss 3.3661 :
+ Epoch 4.0, Image 104900, Loss 3.3661 :
+ Epoch 4.0, Image 105000, Loss 3.3663 :
+ Epoch 4.0, Image 105100, Loss 3.3665 :
+ Epoch 4.0, Image 105200, Loss 3.3664 :
+ Epoch 4.0, Image 105300, Loss 3.3664 :
+ Epoch 4.0, Image 105400, Loss 3.3666 :
+ Epoch 4.0, Image 105500, Loss 3.3664 :
+ Epoch 4.0, Image 105600, Loss 3.3615 :
+ Epoch 4.0, Image 105700, Loss 3.3644 :
+ Epoch 4.0, Image 105800, Loss 3.3649 :
+ Epoch 4.0, Image 105900, Loss 3.3652 :
+ Epoch 4.0, Image 106000, Loss 3.3625 :
+ Epoch 4.0, Image 106100, Loss 3.3635 :
+ Epoch 4.0, Image 106200, Loss 3.3633 :
+ Epoch 4.0, Image 106300, Loss 3.3629 :
+ Epoch 4.0, Image 106400, Loss 3.3632 :
+ Epoch 4.0, Image 106500, Loss 3.3638 :
+ Epoch 4.0, Image 106600, Loss 3.3642 :
+ Epoch 4.0, Image 106700, Loss 3.3646 :
+ Epoch 4.0, Image 106800, Loss 3.3648 :
+ Epoch 4.0, Image 106900, Loss 3.3654 :
+ Epoch 4.0, Image 107000, Loss 3.3658 :
+ Epoch 4.0, Image 107100, Loss 3.3654 :
+ Epoch 4.0, Image 107200, Loss 3.3657 :
+ Epoch 4.0, Image 107300, Loss 3.3657 :
+ Epoch 4.0, Image 107400, Loss 3.3656 :
+ Epoch 4.0, Image 107500, Loss 3.3659 :
+ Epoch 4.0, Image 107600, Loss 3.3662 :
+ Epoch 4.0, Image 107700, Loss 3.3659 :
+ Epoch 4.0, Image 107800, Loss 3.366 :
+ Epoch 4.0, Image 107900, Loss 3.3659 :
+ Epoch 4.0, Image 108000, Loss 3.3658 :
+ Epoch 4.0, Image 108100, Loss 3.3659 :
+ Epoch 4.0, Image 108200, Loss 3.366 :
+ Epoch 4.0, Image 108300, Loss 3.366 :
+ Epoch 4.0, Image 108400, Loss 3.3656 :
+ Epoch 4.0, Image 108500, Loss 3.3655 :
+ Epoch 4.0, Image 108600, Loss 3.3655 :
+ Epoch 4.0, Image 108700, Loss 3.3655 :
+ Epoch 4.0, Image 108800, Loss 3.3655 :
+ Epoch 4.0, Image 108900, Loss 3.3656 :
+ Epoch 4.0, Image 109000, Loss 3.3657 :
+ Epoch 4.0, Image 109100, Loss 3.3658 :
+ Epoch 4.0, Image 109200, Loss 3.3659 :
+ Epoch 4.0, Image 109300, Loss 3.3661 :
+ Epoch 4.0, Image 109400, Loss 3.3664 :
+ Epoch 4.0, Image 109500, Loss 3.3663 :
+ Epoch 4.0, Image 109600, Loss 3.3664 :
+ Epoch 4.0, Image 109700, Loss 3.3665 :
+ Epoch 4.0, Image 109800, Loss 3.3664 :
+ Epoch 4.0, Image 109900, Loss 3.3665 :
+ Epoch 4.0, Image 110000, Loss 3.3666 :
+ Epoch 4.0, Image 110100, Loss 3.3664 :
+ Epoch 4.0, Image 110200, Loss 3.3665 :
+ Epoch 4.0, Image 110300, Loss 3.3665 :
+ Epoch 4.0, Image 110400, Loss 3.3666 :
+ Epoch 4.0, Image 110500, Loss 3.3666 :
+ Epoch 4.0, Image 110600, Loss 3.3666 :
+ Epoch 4.0, Image 110700, Loss 3.3664 :
+ Epoch 4.0, Image 110800, Loss 3.3665 :
+ Epoch 4.0, Image 110900, Loss 3.3663 :
+ Epoch 4.0, Image 111000, Loss 3.3662 :
+ Epoch 4.0, Image 111100, Loss 3.3664 :
+ Epoch 4.0, Image 111200, Loss 3.3666 :
+ Epoch 4.0, Image 111300, Loss 3.3667 :
+ Epoch 4.0, Image 111400, Loss 3.3668 :
+ Epoch 4.0, Image 111500, Loss 3.3669 :
+ Epoch 4.0, Image 111600, Loss 3.3669 :
+ Epoch 4.0, Image 111700, Loss 3.3668 :
+ Epoch 4.0, Image 111800, Loss 3.3668 :
+ Epoch 4.0, Image 111900, Loss 3.3667 :
+ Epoch 4.0, Image 112000, Loss 3.3668 :
+ Epoch 4.0, Image 112100, Loss 3.3668 :
+ Epoch 4.0, Image 112200, Loss 3.3668 :
+ Epoch 4.0, Image 112300, Loss 3.3668 :
+ Epoch 4.0, Image 112400, Loss 3.3669 :
+ Epoch 4.0, Image 112500, Loss 3.3669 :
+ Epoch 4.0, Image 112600, Loss 3.3669 :
+ Epoch 4.0, Image 112700, Loss 3.3669 :
+ Epoch 4.0, Image 112800, Loss 3.3668 :
+ Epoch 4.0, Image 112900, Loss 3.3669 :
+ Epoch 4.0, Image 113000, Loss 3.3669 :
+ Epoch 4.0, Image 113100, Loss 3.3669 :
+ Epoch 4.0, Image 113200, Loss 3.3669 :
+ Epoch 4.0, Image 113300, Loss 3.3671 :
+ Epoch 4.0, Image 113400, Loss 3.367 :
+ Epoch 4.0, Image 113500, Loss 3.367 :
+ Epoch 4.0, Image 113600, Loss 3.367 :
+ Epoch 4.0, Image 113700, Loss 3.3671 :
+ Epoch 4.0, Image 113800, Loss 3.3672 :
+ Epoch 4.0, Image 113900, Loss 3.3672 :
+ Epoch 4.0, Image 114000, Loss 3.3672 :
+ Epoch 4.0, Image 114100, Loss 3.3673 :
+ Epoch 4.0, Image 114200, Loss 3.3674 :
+ Epoch 4.0, Image 114300, Loss 3.3674 :
+ Epoch 4.0, Image 114400, Loss 3.3674 :
+ Epoch 4.0, Image 114500, Loss 3.3674 :
+ Epoch 4.0, Image 114600, Loss 3.3674 :
+ Epoch 4.0, Image 114700, Loss 3.3674 :
+ Epoch 4.0, Image 114800, Loss 3.3674 :
+ Epoch 4.0, Image 114900, Loss 3.3675 :
+ Epoch 4.0, Image 115000, Loss 3.3675 :
+ Epoch 5.0, Image 115100, Loss 3.3722 :
+ Epoch 5.0, Image 115200, Loss 3.3626 :
+ Epoch 5.0, Image 115300, Loss 3.3653 :
+ Epoch 5.0, Image 115400, Loss 3.3652 :
+ Epoch 5.0, Image 115500, Loss 3.3629 :
+ Epoch 5.0, Image 115600, Loss 3.364 :
+ Epoch 5.0, Image 115700, Loss 3.3641 :
+ Epoch 5.0, Image 115800, Loss 3.364 :
+ Epoch 5.0, Image 115900, Loss 3.3641 :
+ Epoch 5.0, Image 116000, Loss 3.3644 :
+ Epoch 5.0, Image 116100, Loss 3.3647 :
+ Epoch 5.0, Image 116200, Loss 3.3653 :
+ Epoch 5.0, Image 116300, Loss 3.3654 :
+ Epoch 5.0, Image 116400, Loss 3.3659 :
+ Epoch 5.0, Image 116500, Loss 3.3661 :
+ Epoch 5.0, Image 116600, Loss 3.3657 :
+ Epoch 5.0, Image 116700, Loss 3.3659 :
+ Epoch 5.0, Image 116800, Loss 3.3659 :
+ Epoch 5.0, Image 116900, Loss 3.3658 :
+ Epoch 5.0, Image 117000, Loss 3.3657 :
+ Epoch 5.0, Image 117100, Loss 3.3661 :
+ Epoch 5.0, Image 117200, Loss 3.3661 :
+ Epoch 5.0, Image 117300, Loss 3.3659 :
+ Epoch 5.0, Image 117400, Loss 3.3659 :
+ Epoch 5.0, Image 117500, Loss 3.3657 :
+ Epoch 5.0, Image 117600, Loss 3.3657 :
+ Epoch 5.0, Image 117700, Loss 3.3658 :
+ Epoch 5.0, Image 117800, Loss 3.3657 :
+ Epoch 5.0, Image 117900, Loss 3.3655 :
+ Epoch 5.0, Image 118000, Loss 3.3653 :
+ Epoch 5.0, Image 118100, Loss 3.3652 :
+ Epoch 5.0, Image 118200, Loss 3.3654 :
+ Epoch 5.0, Image 118300, Loss 3.3654 :
+ Epoch 5.0, Image 118400, Loss 3.3654 :
+ Epoch 5.0, Image 118500, Loss 3.3653 :
+ Epoch 5.0, Image 118600, Loss 3.3655 :
+ Epoch 5.0, Image 118700, Loss 3.3656 :
+ Epoch 5.0, Image 118800, Loss 3.3657 :
+ Epoch 5.0, Image 118900, Loss 3.366 :
+ Epoch 5.0, Image 119000, Loss 3.366 :
+ Epoch 5.0, Image 119100, Loss 3.366 :
+ Epoch 5.0, Image 119200, Loss 3.3662 :
+ Epoch 5.0, Image 119300, Loss 3.366 :
+ Epoch 5.0, Image 119400, Loss 3.3662 :
+ Epoch 5.0, Image 119500, Loss 3.3662 :
+ Epoch 5.0, Image 119600, Loss 3.3661 :
+ Epoch 5.0, Image 119700, Loss 3.3662 :
+ Epoch 5.0, Image 119800, Loss 3.3661 :
+ Epoch 5.0, Image 119900, Loss 3.3661 :
+ Epoch 5.0, Image 120000, Loss 3.3661 :
+ Epoch 5.0, Image 120100, Loss 3.3661 :
+ Epoch 5.0, Image 120200, Loss 3.366 :
+ Epoch 5.0, Image 120300, Loss 3.3661 :
+ Epoch 5.0, Image 120400, Loss 3.366 :
+ Epoch 5.0, Image 120500, Loss 3.366 :
+ Epoch 5.0, Image 120600, Loss 3.366 :
+ Epoch 5.0, Image 120700, Loss 3.3663 :
+ Epoch 5.0, Image 120800, Loss 3.3663 :
+ Epoch 5.0, Image 120900, Loss 3.3664 :
+ Epoch 5.0, Image 121000, Loss 3.3665 :
+ Epoch 5.0, Image 121100, Loss 3.3666 :
+ Epoch 5.0, Image 121200, Loss 3.3665 :
+ Epoch 5.0, Image 121300, Loss 3.3664 :
+ Epoch 5.0, Image 121400, Loss 3.3663 :
+ Epoch 5.0, Image 121500, Loss 3.3664 :
+ Epoch 5.0, Image 121600, Loss 3.3664 :
+ Epoch 5.0, Image 121700, Loss 3.3664 :
+ Epoch 5.0, Image 121800, Loss 3.3664 :
+ Epoch 5.0, Image 121900, Loss 3.3665 :
+ Epoch 5.0, Image 122000, Loss 3.3666 :
+ Epoch 5.0, Image 122100, Loss 3.3666 :
+ Epoch 5.0, Image 122200, Loss 3.3665 :
+ Epoch 5.0, Image 122300, Loss 3.3665 :
+ Epoch 5.0, Image 122400, Loss 3.3666 :
+ Epoch 5.0, Image 122500, Loss 3.3665 :
+ Epoch 5.0, Image 122600, Loss 3.3666 :
+ Epoch 5.0, Image 122700, Loss 3.3666 :
+ Epoch 5.0, Image 122800, Loss 3.3667 :
+ Epoch 5.0, Image 122900, Loss 3.3667 :
+ Epoch 5.0, Image 123000, Loss 3.3666 :
+ Epoch 5.0, Image 123100, Loss 3.3666 :
+ Epoch 5.0, Image 123200, Loss 3.3667 :
+ Epoch 5.0, Image 123300, Loss 3.3667 :
+ Epoch 5.0, Image 123400, Loss 3.3667 :
+ Epoch 5.0, Image 123500, Loss 3.3668 :
+ Epoch 5.0, Image 123600, Loss 3.3669 :
+ Epoch 5.0, Image 123700, Loss 3.3669 :
+ Epoch 5.0, Image 123800, Loss 3.367 :
+ Epoch 5.0, Image 123900, Loss 3.367 :
+ Epoch 5.0, Image 124000, Loss 3.3669 :
+ Epoch 5.0, Image 124100, Loss 3.3669 :
+ Epoch 5.0, Image 124200, Loss 3.367 :
+ Epoch 5.0, Image 124300, Loss 3.367 :
+ Epoch 5.0, Image 124400, Loss 3.3671 :
+ Epoch 5.0, Image 124500, Loss 3.3671 :
+ Epoch 6.0, Image 124600, Loss 3.336 :
+ Epoch 6.0, Image 124700, Loss 3.3638 :
+ Epoch 6.0, Image 124800, Loss 3.3645 :
+ Epoch 6.0, Image 124900, Loss 3.3657 :
+ Epoch 6.0, Image 125000, Loss 3.3635 :
+ Epoch 6.0, Image 125100, Loss 3.3641 :
+ Epoch 6.0, Image 125200, Loss 3.3643 :
+ Epoch 6.0, Image 125300, Loss 3.3646 :
+ Epoch 6.0, Image 125400, Loss 3.3645 :
+ Epoch 6.0, Image 125500, Loss 3.3647 :
+ Epoch 6.0, Image 125600, Loss 3.3652 :
+ Epoch 6.0, Image 125700, Loss 3.3656 :
+ Epoch 6.0, Image 125800, Loss 3.3657 :
+ Epoch 6.0, Image 125900, Loss 3.366 :
+ Epoch 6.0, Image 126000, Loss 3.3664 :
+ Epoch 6.0, Image 126100, Loss 3.3661 :
+ Epoch 6.0, Image 126200, Loss 3.3662 :
+ Epoch 6.0, Image 126300, Loss 3.366 :
+ Epoch 6.0, Image 126400, Loss 3.3658 :
+ Epoch 6.0, Image 126500, Loss 3.3659 :
+ Epoch 6.0, Image 126600, Loss 3.3661 :
+ Epoch 6.0, Image 126700, Loss 3.3664 :
+ Epoch 6.0, Image 126800, Loss 3.3661 :
+ Epoch 6.0, Image 126900, Loss 3.366 :
+ Epoch 6.0, Image 127000, Loss 3.3657 :
+ Epoch 6.0, Image 127100, Loss 3.3656 :
+ Epoch 6.0, Image 127200, Loss 3.3658 :
+ Epoch 6.0, Image 127300, Loss 3.3658 :
+ Epoch 6.0, Image 127400, Loss 3.3656 :
+ Epoch 6.0, Image 127500, Loss 3.3655 :
+ Epoch 6.0, Image 127600, Loss 3.3653 :
+ Epoch 6.0, Image 127700, Loss 3.3654 :
+ Epoch 6.0, Image 127800, Loss 3.3654 :
+ Epoch 6.0, Image 127900, Loss 3.3654 :
+ Epoch 6.0, Image 128000, Loss 3.3652 :
+ Epoch 6.0, Image 128100, Loss 3.3655 :
+ Epoch 6.0, Image 128200, Loss 3.3655 :
+ Epoch 6.0, Image 128300, Loss 3.3655 :
+ Epoch 6.0, Image 128400, Loss 3.3658 :
+ Epoch 6.0, Image 128500, Loss 3.3658 :
+ Epoch 6.0, Image 128600, Loss 3.3659 :
+ Epoch 6.0, Image 128700, Loss 3.366 :
+ Epoch 6.0, Image 128800, Loss 3.366 :
+ Epoch 6.0, Image 128900, Loss 3.3661 :
+ Epoch 6.0, Image 129000, Loss 3.3661 :
+ Epoch 6.0, Image 129100, Loss 3.3659 :
+ Epoch 6.0, Image 129200, Loss 3.366 :
+ Epoch 6.0, Image 129300, Loss 3.366 :
+ Epoch 6.0, Image 129400, Loss 3.366 :
+ Epoch 6.0, Image 129500, Loss 3.366 :
+ Epoch 6.0, Image 129600, Loss 3.3659 :
+ Epoch 6.0, Image 129700, Loss 3.3658 :
+ Epoch 6.0, Image 129800, Loss 3.3659 :
+ Epoch 6.0, Image 129900, Loss 3.366 :
+ Epoch 6.0, Image 130000, Loss 3.3659 :
+ Epoch 6.0, Image 130100, Loss 3.3659 :
+ Epoch 6.0, Image 130200, Loss 3.3661 :
+ Epoch 6.0, Image 130300, Loss 3.3662 :
+ Epoch 6.0, Image 130400, Loss 3.3662 :
+ Epoch 6.0, Image 130500, Loss 3.3663 :
+ Epoch 6.0, Image 130600, Loss 3.3664 :
+ Epoch 6.0, Image 130700, Loss 3.3663 :
+ Epoch 6.0, Image 130800, Loss 3.3663 :
+ Epoch 6.0, Image 130900, Loss 3.3662 :
+ Epoch 6.0, Image 131000, Loss 3.3663 :
+ Epoch 6.0, Image 131100, Loss 3.3663 :
+ Epoch 6.0, Image 131200, Loss 3.3663 :
+ Epoch 6.0, Image 131300, Loss 3.3663 :
+ Epoch 6.0, Image 131400, Loss 3.3663 :
+ Epoch 6.0, Image 131500, Loss 3.3664 :
+ Epoch 6.0, Image 131600, Loss 3.3665 :
+ Epoch 6.0, Image 131700, Loss 3.3664 :
+ Epoch 6.0, Image 131800, Loss 3.3664 :
+ Epoch 6.0, Image 131900, Loss 3.3664 :
+ Epoch 6.0, Image 132000, Loss 3.3664 :
+ Epoch 6.0, Image 132100, Loss 3.3664 :
+ Epoch 6.0, Image 132200, Loss 3.3664 :
+ Epoch 6.0, Image 132300, Loss 3.3665 :
+ Epoch 6.0, Image 132400, Loss 3.3664 :
+ Epoch 6.0, Image 132500, Loss 3.3664 :
+ Epoch 6.0, Image 132600, Loss 3.3664 :
+ Epoch 6.0, Image 132700, Loss 3.3664 :
+ Epoch 6.0, Image 132800, Loss 3.3665 :
+ Epoch 6.0, Image 132900, Loss 3.3665 :
+ Epoch 6.0, Image 133000, Loss 3.3665 :
+ Epoch 6.0, Image 133100, Loss 3.3667 :
+ Epoch 6.0, Image 133200, Loss 3.3667 :
+ Epoch 6.0, Image 133300, Loss 3.3668 :
+ Epoch 6.0, Image 133400, Loss 3.3668 :
+ Epoch 6.0, Image 133500, Loss 3.3668 :
+ Epoch 6.0, Image 133600, Loss 3.3667 :
+ Epoch 6.0, Image 133700, Loss 3.3668 :
+ Epoch 6.0, Image 133800, Loss 3.3668 :
+ Epoch 6.0, Image 133900, Loss 3.3669 :
+ Epoch 6.0, Image 134000, Loss 3.3669 :
+ Epoch 6.0, Image 134100, Loss 3.3668 :
+ Epoch 7.0, Image 134200, Loss 3.3634 :
+ Epoch 7.0, Image 134300, Loss 3.365 :
+ Epoch 7.0, Image 134400, Loss 3.3662 :
+ Epoch 7.0, Image 134500, Loss 3.3646 :
+ Epoch 7.0, Image 134600, Loss 3.3644 :
+ Epoch 7.0, Image 134700, Loss 3.3648 :
+ Epoch 7.0, Image 134800, Loss 3.3646 :
+ Epoch 7.0, Image 134900, Loss 3.365 :
+ Epoch 7.0, Image 135000, Loss 3.3654 :
+ Epoch 7.0, Image 135100, Loss 3.3655 :
+ Epoch 7.0, Image 135200, Loss 3.3658 :
+ Epoch 7.0, Image 135300, Loss 3.366 :
+ Epoch 7.0, Image 135400, Loss 3.3664 :
+ Epoch 7.0, Image 135500, Loss 3.3667 :
+ Epoch 7.0, Image 135600, Loss 3.3665 :
+ Epoch 7.0, Image 135700, Loss 3.3665 :
+ Epoch 7.0, Image 135800, Loss 3.3662 :
+ Epoch 7.0, Image 135900, Loss 3.3659 :
+ Epoch 7.0, Image 136000, Loss 3.3661 :
+ Epoch 7.0, Image 136100, Loss 3.3663 :
+ Epoch 7.0, Image 136200, Loss 3.3664 :
+ Epoch 7.0, Image 136300, Loss 3.3663 :
+ Epoch 7.0, Image 136400, Loss 3.3661 :
+ Epoch 7.0, Image 136500, Loss 3.3658 :
+ Epoch 7.0, Image 136600, Loss 3.3656 :
+ Epoch 7.0, Image 136700, Loss 3.3658 :
+ Epoch 7.0, Image 136800, Loss 3.3658 :
+ Epoch 7.0, Image 136900, Loss 3.3657 :
+ Epoch 7.0, Image 137000, Loss 3.3656 :
+ Epoch 7.0, Image 137100, Loss 3.3655 :
+ Epoch 7.0, Image 137200, Loss 3.3655 :
+ Epoch 7.0, Image 137300, Loss 3.3654 :
+ Epoch 7.0, Image 137400, Loss 3.3655 :
+ Epoch 7.0, Image 137500, Loss 3.3652 :
+ Epoch 7.0, Image 137600, Loss 3.3654 :
+ Epoch 7.0, Image 137700, Loss 3.3655 :
+ Epoch 7.0, Image 137800, Loss 3.3655 :
+ Epoch 7.0, Image 137900, Loss 3.3657 :
+ Epoch 7.0, Image 138000, Loss 3.3657 :
+ Epoch 7.0, Image 138100, Loss 3.3659 :
+ Epoch 7.0, Image 138200, Loss 3.366 :
+ Epoch 7.0, Image 138300, Loss 3.366 :
+ Epoch 7.0, Image 138400, Loss 3.366 :
+ Epoch 7.0, Image 138500, Loss 3.366 :
+ Epoch 7.0, Image 138600, Loss 3.3659 :
+ Epoch 7.0, Image 138700, Loss 3.3659 :
+ Epoch 7.0, Image 138800, Loss 3.3659 :
+ Epoch 7.0, Image 138900, Loss 3.3658 :
+ Epoch 7.0, Image 139000, Loss 3.3659 :
+ Epoch 7.0, Image 139100, Loss 3.3659 :
+ Epoch 7.0, Image 139200, Loss 3.3657 :
+ Epoch 7.0, Image 139300, Loss 3.3658 :
+ Epoch 7.0, Image 139400, Loss 3.3659 :
+ Epoch 7.0, Image 139500, Loss 3.3658 :
+ Epoch 7.0, Image 139600, Loss 3.3659 :
+ Epoch 7.0, Image 139700, Loss 3.366 :
+ Epoch 7.0, Image 139800, Loss 3.3661 :
+ Epoch 7.0, Image 139900, Loss 3.3662 :
+ Epoch 7.0, Image 140000, Loss 3.3663 :
+ Epoch 7.0, Image 140100, Loss 3.3663 :
+ Epoch 7.0, Image 140200, Loss 3.3663 :
+ Epoch 7.0, Image 140300, Loss 3.3662 :
+ Epoch 7.0, Image 140400, Loss 3.3661 :
+ Epoch 7.0, Image 140500, Loss 3.3662 :
+ Epoch 7.0, Image 140600, Loss 3.3663 :
+ Epoch 7.0, Image 140700, Loss 3.3662 :
+ Epoch 7.0, Image 140800, Loss 3.3662 :
+ Epoch 7.0, Image 140900, Loss 3.3663 :
+ Epoch 7.0, Image 141000, Loss 3.3663 :
+ Epoch 7.0, Image 141100, Loss 3.3664 :
+ Epoch 7.0, Image 141200, Loss 3.3663 :
+ Epoch 7.0, Image 141300, Loss 3.3663 :
+ Epoch 7.0, Image 141400, Loss 3.3663 :
+ Epoch 7.0, Image 141500, Loss 3.3663 :
+ Epoch 7.0, Image 141600, Loss 3.3663 :
+ Epoch 7.0, Image 141700, Loss 3.3663 :
+ Epoch 7.0, Image 141800, Loss 3.3664 :
+ Epoch 7.0, Image 141900, Loss 3.3664 :
+ Epoch 7.0, Image 142000, Loss 3.3664 :
+ Epoch 7.0, Image 142100, Loss 3.3663 :
+ Epoch 7.0, Image 142200, Loss 3.3663 :
+ Epoch 7.0, Image 142300, Loss 3.3664 :
+ Epoch 7.0, Image 142400, Loss 3.3664 :
+ Epoch 7.0, Image 142500, Loss 3.3664 :
+ Epoch 7.0, Image 142600, Loss 3.3665 :
+ Epoch 7.0, Image 142700, Loss 3.3666 :
+ Epoch 7.0, Image 142800, Loss 3.3667 :
+ Epoch 7.0, Image 142900, Loss 3.3667 :
+ Epoch 7.0, Image 143000, Loss 3.3667 :
+ Epoch 7.0, Image 143100, Loss 3.3666 :
+ Epoch 7.0, Image 143200, Loss 3.3667 :
+ Epoch 7.0, Image 143300, Loss 3.3667 :
+ Epoch 7.0, Image 143400, Loss 3.3667 :
+ Epoch 7.0, Image 143500, Loss 3.3667 :
+ Epoch 7.0, Image 143600, Loss 3.3667 :
+ Epoch 8.0, Image 143700, Loss 3.3672 :
+ Epoch 8.0, Image 143800, Loss 3.3653 :
+ Epoch 8.0, Image 143900, Loss 3.3662 :
+ Epoch 8.0, Image 144000, Loss 3.3652 :
+ Epoch 8.0, Image 144100, Loss 3.3643 :
+ Epoch 8.0, Image 144200, Loss 3.3651 :
+ Epoch 8.0, Image 144300, Loss 3.3654 :
+ Epoch 8.0, Image 144400, Loss 3.3654 :
+ Epoch 8.0, Image 144500, Loss 3.3656 :
+ Epoch 8.0, Image 144600, Loss 3.3661 :
+ Epoch 8.0, Image 144700, Loss 3.3661 :
+ Epoch 8.0, Image 144800, Loss 3.3662 :
+ Epoch 8.0, Image 144900, Loss 3.3667 :
+ Epoch 8.0, Image 145000, Loss 3.3671 :
+ Epoch 8.0, Image 145100, Loss 3.3668 :
+ Epoch 8.0, Image 145200, Loss 3.3667 :
+ Epoch 8.0, Image 145300, Loss 3.3663 :
+ Epoch 8.0, Image 145400, Loss 3.3661 :
+ Epoch 8.0, Image 145500, Loss 3.3662 :
+ Epoch 8.0, Image 145600, Loss 3.3664 :
+ Epoch 8.0, Image 145700, Loss 3.3666 :
+ Epoch 8.0, Image 145800, Loss 3.3665 :
+ Epoch 8.0, Image 145900, Loss 3.3663 :
+ Epoch 8.0, Image 146000, Loss 3.366 :
+ Epoch 8.0, Image 146100, Loss 3.3658 :
+ Epoch 8.0, Image 146200, Loss 3.366 :
+ Epoch 8.0, Image 146300, Loss 3.3659 :
+ Epoch 8.0, Image 146400, Loss 3.3658 :
+ Epoch 8.0, Image 146500, Loss 3.3657 :
+ Epoch 8.0, Image 146600, Loss 3.3656 :
+ Epoch 8.0, Image 146700, Loss 3.3656 :
+ Epoch 8.0, Image 146800, Loss 3.3656 :
+ Epoch 8.0, Image 146900, Loss 3.3655 :
+ Epoch 8.0, Image 147000, Loss 3.3653 :
+ Epoch 8.0, Image 147100, Loss 3.3655 :
+ Epoch 8.0, Image 147200, Loss 3.3655 :
+ Epoch 8.0, Image 147300, Loss 3.3655 :
+ Epoch 8.0, Image 147400, Loss 3.3656 :
+ Epoch 8.0, Image 147500, Loss 3.3657 :
+ Epoch 8.0, Image 147600, Loss 3.3659 :
+ Epoch 8.0, Image 147700, Loss 3.366 :
+ Epoch 8.0, Image 147800, Loss 3.366 :
+ Epoch 8.0, Image 147900, Loss 3.3659 :
+ Epoch 8.0, Image 148000, Loss 3.366 :
+ Epoch 8.0, Image 148100, Loss 3.3659 :
+ Epoch 8.0, Image 148200, Loss 3.366 :
+ Epoch 8.0, Image 148300, Loss 3.3659 :
+ Epoch 8.0, Image 148400, Loss 3.3658 :
+ Epoch 8.0, Image 148500, Loss 3.3659 :
+ Epoch 8.0, Image 148600, Loss 3.3658 :
+ Epoch 8.0, Image 148700, Loss 3.3657 :
+ Epoch 8.0, Image 148800, Loss 3.3658 :
+ Epoch 8.0, Image 148900, Loss 3.3659 :
+ Epoch 8.0, Image 149000, Loss 3.3659 :
+ Epoch 8.0, Image 149100, Loss 3.3659 :
+ Epoch 8.0, Image 149200, Loss 3.366 :
+ Epoch 8.0, Image 149300, Loss 3.366 :
+ Epoch 8.0, Image 149400, Loss 3.3662 :
+ Epoch 8.0, Image 149500, Loss 3.3663 :
+ Epoch 8.0, Image 149600, Loss 3.3663 :
+ Epoch 8.0, Image 149700, Loss 3.3664 :
+ Epoch 8.0, Image 149800, Loss 3.3662 :
+ Epoch 8.0, Image 149900, Loss 3.3662 :
+ Epoch 8.0, Image 150000, Loss 3.3662 :
+ Epoch 8.0, Image 150100, Loss 3.3663 :
+ Epoch 8.0, Image 150200, Loss 3.3662 :
+ Epoch 8.0, Image 150300, Loss 3.3662 :
+ Epoch 8.0, Image 150400, Loss 3.3663 :
+ Epoch 8.0, Image 150500, Loss 3.3663 :
+ Epoch 8.0, Image 150600, Loss 3.3664 :
+ Epoch 8.0, Image 150700, Loss 3.3663 :
+ Epoch 8.0, Image 150800, Loss 3.3664 :
+ Epoch 8.0, Image 150900, Loss 3.3663 :
+ Epoch 8.0, Image 151000, Loss 3.3663 :
+ Epoch 8.0, Image 151100, Loss 3.3663 :
+ Epoch 8.0, Image 151200, Loss 3.3663 :
+ Epoch 8.0, Image 151300, Loss 3.3664 :
+ Epoch 8.0, Image 151400, Loss 3.3664 :
+ Epoch 8.0, Image 151500, Loss 3.3663 :
+ Epoch 8.0, Image 151600, Loss 3.3663 :
+ Epoch 8.0, Image 151700, Loss 3.3663 :
+ Epoch 8.0, Image 151800, Loss 3.3663 :
+ Epoch 8.0, Image 151900, Loss 3.3664 :
+ Epoch 8.0, Image 152000, Loss 3.3663 :
+ Epoch 8.0, Image 152100, Loss 3.3665 :
+ Epoch 8.0, Image 152200, Loss 3.3666 :
+ Epoch 8.0, Image 152300, Loss 3.3666 :
+ Epoch 8.0, Image 152400, Loss 3.3666 :
+ Epoch 8.0, Image 152500, Loss 3.3667 :
+ Epoch 8.0, Image 152600, Loss 3.3666 :
+ Epoch 8.0, Image 152700, Loss 3.3666 :
+ Epoch 8.0, Image 152800, Loss 3.3667 :
+ Epoch 8.0, Image 152900, Loss 3.3667 :
+ Epoch 8.0, Image 153000, Loss 3.3667 :
+ Epoch 8.0, Image 153100, Loss 3.3667 :
+ Epoch 9.0, Image 153200, Loss 3.3685 :
+ Epoch 9.0, Image 153300, Loss 3.3653 :
+ Epoch 9.0, Image 153400, Loss 3.3664 :
+ Epoch 9.0, Image 153500, Loss 3.3654 :
+ Epoch 9.0, Image 153600, Loss 3.3645 :
+ Epoch 9.0, Image 153700, Loss 3.3659 :
+ Epoch 9.0, Image 153800, Loss 3.3657 :
+ Epoch 9.0, Image 153900, Loss 3.3657 :
+ Epoch 9.0, Image 154000, Loss 3.3658 :
+ Epoch 9.0, Image 154100, Loss 3.3664 :
+ Epoch 6.0, Image 156000, Loss 3.3696 :
+ Epoch 6.0, Image 158000, Loss 3.3687 :
+ Epoch 6.0, Image 160000, Loss 3.3684 :
+ Epoch 6.0, Image 162000, Loss 3.3679 :
+ Epoch 6.0, Image 164000, Loss 3.3677 :
+ Epoch 6.0, Image 166000, Loss 3.3674 :
+ Epoch 6.0, Image 168000, Loss 3.3672 :
+ Epoch 6.0, Image 170000, Loss 3.3673 :
+ Epoch 6.0, Image 172000, Loss 3.3673 :
+ Epoch 7.0, Image 174000, Loss 3.3687 :
+ Epoch 7.0, Image 176000, Loss 3.3686 :
+ Epoch 7.0, Image 178000, Loss 3.3676 :
+ Epoch 7.0, Image 180000, Loss 3.3675 :
+ Epoch 7.0, Image 182000, Loss 3.3674 :
+ Epoch 7.0, Image 184000, Loss 3.3673 :
+ Epoch 7.0, Image 186000, Loss 3.3671 :
+ Epoch 7.0, Image 188000, Loss 3.367 :
+ Epoch 7.0, Image 190000, Loss 3.3671 :
+ Epoch 8.0, Image 192000, Loss 3.3689 :
+ Epoch 8.0, Image 194000, Loss 3.3679 :
+ Epoch 8.0, Image 196000, Loss 3.3675 :
+ Epoch 8.0, Image 198000, Loss 3.3674 :
+ Epoch 8.0, Image 200000, Loss 3.3673 :
+ Epoch 8.0, Image 202000, Loss 3.3673 :
+ Epoch 8.0, Image 204000, Loss 3.367 :
+ Epoch 8.0, Image 206000, Loss 3.367 :
+ Epoch 8.0, Image 208000, Loss 3.367 :
+ Epoch 9.0, Image 210000, Loss 3.3689 :
+ Epoch 9.0, Image 212000, Loss 3.3683 :
+ Epoch 9.0, Image 214000, Loss 3.3674 :
+ Epoch 9.0, Image 216000, Loss 3.3674 :
+ Epoch 9.0, Image 218000, Loss 3.3671 :
+ Epoch 9.0, Image 220000, Loss 3.3673 :
+ Epoch 9.0, Image 222000, Loss 3.3669 :
+ Epoch 9.0, Image 224000, Loss 3.3668 :
+ Epoch 9.0, Image 226000, Loss 3.3669 :
+ Epoch 9.0, Image 228000, Loss 3.3671 :
+ Epoch 10.0, Image 230000, Loss 3.3677 :
+ Epoch 10.0, Image 232000, Loss 3.3674 :
+ Epoch 10.0, Image 234000, Loss 3.3674 :
+ Epoch 10.0, Image 236000, Loss 3.3671 :
+ Epoch 10.0, Image 238000, Loss 3.3672 :
+ Epoch 10.0, Image 240000, Loss 3.3669 :
+ Epoch 10.0, Image 242000, Loss 3.3668 :
+ Epoch 10.0, Image 244000, Loss 3.3669 :
+ Epoch 10.0, Image 246000, Loss 3.367 :
+ Epoch 11.0, Image 248000, Loss 3.3678 :
+ Epoch 11.0, Image 250000, Loss 3.3678 :
+ Epoch 11.0, Image 252000, Loss 3.3671 :
+ Epoch 11.0, Image 254000, Loss 3.3671 :
+ Epoch 11.0, Image 256000, Loss 3.3671 :
+ Epoch 11.0, Image 258000, Loss 3.367 :
+ Epoch 11.0, Image 260000, Loss 3.3668 :
+ Epoch 11.0, Image 262000, Loss 3.3668 :
+ Epoch 11.0, Image 264000, Loss 3.367 :
+ Epoch 12.0, Image 266000, Loss 3.368 :
+ Epoch 12.0, Image 268000, Loss 3.3674 :
+ Epoch 12.0, Image 270000, Loss 3.3671 :
+ Epoch 12.0, Image 272000, Loss 3.367 :
+ Epoch 12.0, Image 274000, Loss 3.3669 :
+ Epoch 12.0, Image 276000, Loss 3.367 :
+ Epoch 10.0, Image 278000, Loss 3.3663 :
+ Epoch 10.0, Image 280000, Loss 3.3669 :
+ Epoch 10.0, Image 282000, Loss 3.3654 :
+ Epoch 10.0, Image 284000, Loss 3.3666 :
+ Epoch 10.0, Image 286000, Loss 3.3674 :
+ Epoch 11.0, Image 288000, Loss 3.3677 :
+ Epoch 11.0, Image 290000, Loss 3.3666 :
+ Epoch 11.0, Image 292000, Loss 3.365 :
+ Epoch 10, Image 278000, Loss 3.3652
+Epoch 10, Image 280000, Loss 3.3662
+Epoch 10, Image 282000, Loss 3.3647
+Epoch 10, Image 284000, Loss 3.3667
+Epoch 10, Image 286000, Loss 3.3675
+Epoch 11, Image 288000, Loss 3.3693
+Epoch 11, Image 290000, Loss 3.3682
+Epoch 11, Image 292000, Loss 3.3667
+Epoch 11, Image 294000, Loss 3.3676
+Epoch 11, Image 296000, Loss 3.3684
+Epoch 11, Image 298000, Loss 3.3669
+Epoch 11, Image 300000, Loss 3.3684
+Epoch 11, Image 302000, Loss 3.3653
+Epoch 11, Image 304000, Loss 3.3674
+Epoch 11, Image 306000, Loss 3.3670
+Epoch 11, Image 308000, Loss 3.3669
+Epoch 11, Image 310000, Loss 3.3656
+Epoch 11, Image 312000, Loss 3.3663
+Epoch 11, Image 314000, Loss 3.3675
+Epoch 11, Image 316000, Loss 3.3680
+Epoch 12, Image 318000, Loss 3.3676
+Epoch 12, Image 320000, Loss 3.3665
+Epoch 12, Image 322000, Loss 3.3671
+Epoch 12, Image 324000, Loss 3.3677
+Epoch 12, Image 326000, Loss 3.3663
+Epoch 12, Image 328000, Loss 3.3672
+Epoch 12, Image 330000, Loss 3.3686
+Epoch 12, Image 332000, Loss 3.3663
+Epoch 12, Image 334000, Loss 3.3668
+Epoch 12, Image 336000, Loss 3.3674
+Epoch 12, Image 338000, Loss 3.3666
+Epoch 12, Image 340000, Loss 3.3654
+Epoch 12, Image 342000, Loss 3.3667
+Epoch 12, Image 344000, Loss 3.3677
+Epoch 13, Image 346000, Loss 3.3672
+Epoch 13, Image 348000, Loss 3.3657
+Epoch 13, Image 350000, Loss 3.3671
+Epoch 13, Image 352000, Loss 3.3670
+Epoch 13, Image 354000, Loss 3.3671
+Epoch 13, Image 356000, Loss 3.3665
+Epoch 13, Image 358000, Loss 3.3679
+Epoch 13, Image 360000, Loss 3.3674
+Epoch 13, Image 362000, Loss 3.3666
+Epoch 13, Image 364000, Loss 3.3668
+Epoch 13, Image 366000, Loss 3.3668
+Epoch 13, Image 368000, Loss 3.3652
+Epoch 13, Image 370000, Loss 3.3666
+Epoch 13, Image 372000, Loss 3.3678
+Epoch 13, Image 374000, Loss 3.3683
+Epoch 14, Image 376000, Loss 3.3665
+Epoch 14, Image 378000, Loss 3.3658
+Epoch 14, Image 380000, Loss 3.3676
+Epoch 14, Image 382000, Loss 3.3678
+Epoch 14, Image 384000, Loss 3.3657
+Epoch 14, Image 386000, Loss 3.3672
+Epoch 14, Image 388000, Loss 3.3685
+Epoch 14, Image 390000, Loss 3.3664
+Epoch 14, Image 392000, Loss 3.3671
+Epoch 14, Image 394000, Loss 3.3673
+Epoch 14, Image 396000, Loss 3.3665
+Epoch 14, Image 398000, Loss 3.3655
+Epoch 14, Image 400000, Loss 3.3671
+Epoch 14, Image 402000, Loss 3.3683
+Epoch 15, Image 404000, Loss 3.3669
+Epoch 15, Image 406000, Loss 3.3658
+Epoch 15, Image 408000, Loss 3.3672
+Epoch 15, Image 410000, Loss 3.3672
+Epoch 15, Image 412000, Loss 3.3662
+Epoch 15, Image 414000, Loss 3.3670
+Epoch 15, Image 416000, Loss 3.3673
+Epoch 15, Image 418000, Loss 3.3674
+Epoch 15, Image 420000, Loss 3.3666
+Epoch 15, Image 422000, Loss 3.3674
+Epoch 15, Image 424000, Loss 3.3674
+Epoch 15, Image 426000, Loss 3.3653
+Epoch 15, Image 428000, Loss 3.3670
+Epoch 15, Image 430000, Loss 3.3672
+Epoch 16, Image 432000, Loss 3.3674
+Epoch 16, Image 434000, Loss 3.3658
+Epoch 16, Image 436000, Loss 3.3664
+Epoch 16, Image 438000, Loss 3.3675
+Epoch 16, Image 440000, Loss 3.3672
+Epoch 16, Image 442000, Loss 3.3664
+Epoch 16, Image 444000, Loss 3.3676
+Epoch 16, Image 446000, Loss 3.3677
+Epoch 16, Image 448000, Loss 3.3667
+Epoch 16, Image 450000, Loss 3.3671
+Epoch 16, Image 452000, Loss 3.3671
+Epoch 16, Image 454000, Loss 3.3657
+Epoch 16, Image 456000, Loss 3.3665
+Epoch 16, Image 458000, Loss 3.3674
+Epoch 16, Image 460000, Loss 3.3680
+Epoch 17, Image 462000, Loss 3.3664
+Epoch 17, Image 464000, Loss 3.3658
+Epoch 17, Image 466000, Loss 3.3671
+Epoch 17, Image 468000, Loss 3.3677
+Epoch 17, Image 470000, Loss 3.3658
+Epoch 17, Image 472000, Loss 3.3665
+Epoch 17, Image 474000, Loss 3.3685
+Epoch 17, Image 476000, Loss 3.3662
+Epoch 17, Image 478000, Loss 3.3676
+Epoch 17, Image 480000, Loss 3.3677
+Epoch 17, Image 482000, Loss 3.3668
+Epoch 17, Image 484000, Loss 3.3657
+Epoch 17, Image 486000, Loss 3.3671
+Epoch 17, Image 488000, Loss 3.3682
+Epoch 18, Image 490000, Loss 3.3671
+Epoch 18, Image 492000, Loss 3.3658
+Epoch 18, Image 494000, Loss 3.3670
+Epoch 18, Image 496000, Loss 3.3672
+Epoch 18, Image 498000, Loss 3.3674
+Epoch 18, Image 500000, Loss 3.3660
+Epoch 18, Image 502000, Loss 3.3679
+Epoch 18, Image 504000, Loss 3.3679
+Epoch 18, Image 506000, Loss 3.3673
+Epoch 18, Image 508000, Loss 3.3673
+Epoch 18, Image 510000, Loss 3.3669
+Epoch 18, Image 512000, Loss 3.3657
+Epoch 18, Image 514000, Loss 3.3666
+Epoch 18, Image 516000, Loss 3.3679
+Epoch 19, Image 518000, Loss 3.3662
+Epoch 19, Image 520000, Loss 3.3660
+Epoch 19, Image 522000, Loss 3.3659
+Epoch 19, Image 524000, Loss 3.3677
+Epoch 19, Image 526000, Loss 3.3674
+Epoch 19, Image 528000, Loss 3.3659
+Epoch 19, Image 530000, Loss 3.3671
+Epoch 19, Image 532000, Loss 3.3684
+Epoch 19, Image 534000, Loss 3.3667
+Epoch 19, Image 536000, Loss 3.3665
+Epoch 19, Image 538000, Loss 3.3671
+Epoch 19, Image 540000, Loss 3.3662
+Epoch 19, Image 542000, Loss 3.3660
+Epoch 19, Image 544000, Loss 3.3671
+Epoch 19, Image 546000, Loss 3.3678
+Epoch 20, Image 548000, Loss 3.3663
+Epoch 20, Image 550000, Loss 3.3654
+Epoch 20, Image 552000, Loss 3.3655
+Epoch 20, Image 554000, Loss 3.3676
+Epoch 20, Image 556000, Loss 3.3658
+Epoch 20, Image 558000, Loss 3.3666
+Epoch 20, Image 560000, Loss 3.3681
+Epoch 20, Image 562000, Loss 3.3668
+Epoch 20, Image 564000, Loss 3.3666
+Epoch 20, Image 566000, Loss 3.3676
+Epoch 20, Image 568000, Loss 3.3669
+Epoch 20, Image 570000, Loss 3.3655
+Epoch 20, Image 572000, Loss 3.3670
+Epoch 20, Image 574000, Loss 3.3673
+Epoch 21, Image 576000, Loss 3.3678
+Epoch 21, Image 578000, Loss 3.3648
+Epoch 21, Image 580000, Loss 3.3669
+Epoch 21, Image 582000, Loss 3.3670
+Epoch 21, Image 584000, Loss 3.3672
+Epoch 21, Image 586000, Loss 3.3666
+Epoch 21, Image 588000, Loss 3.3678
+Epoch 21, Image 590000, Loss 3.3677
+Epoch 21, Image 592000, Loss 3.3670
+Epoch 21, Image 594000, Loss 3.3673
+Epoch 21, Image 596000, Loss 3.3673
+Epoch 21, Image 598000, Loss 3.3659
+Epoch 21, Image 600000, Loss 3.3663
+Epoch 21, Image 602000, Loss 3.3680
+Epoch 21, Image 604000, Loss 3.3688
+Epoch 22, Image 606000, Loss 3.3664
+Epoch 22, Image 608000, Loss 3.3656
+Epoch 22, Image 610000, Loss 3.3677
+Epoch 22, Image 612000, Loss 3.3681
+Epoch 22, Image 614000, Loss 3.3663
+Epoch 22, Image 616000, Loss 3.3665
+Epoch 22, Image 618000, Loss 3.3691
+Epoch 22, Image 620000, Loss 3.3658
+Epoch 22, Image 622000, Loss 3.3675
+Epoch 22, Image 624000, Loss 3.3677
+Epoch 22, Image 626000, Loss 3.3665
+Epoch 22, Image 628000, Loss 3.3654
+Epoch 22, Image 630000, Loss 3.3669
+Epoch 22, Image 632000, Loss 3.3682
+Epoch 23, Image 634000, Loss 3.3667
+Epoch 23, Image 636000, Loss 3.3651
+Epoch 23, Image 638000, Loss 3.3671
+Epoch 23, Image 640000, Loss 3.3669
+Epoch 23, Image 642000, Loss 3.3670
+Epoch 23, Image 644000, Loss 3.3665
+Epoch 23, Image 646000, Loss 3.3670
+Epoch 23, Image 648000, Loss 3.3674
+Epoch 23, Image 650000, Loss 3.3666
+Epoch 23, Image 652000, Loss 3.3667
+Epoch 23, Image 654000, Loss 3.3669
+Epoch 23, Image 656000, Loss 3.3647
+Epoch 23, Image 658000, Loss 3.3663
+Epoch 23, Image 660000, Loss 3.3672
+Epoch 24, Image 662000, Loss 3.3663
+Epoch 24, Image 664000, Loss 3.3654
+Epoch 24, Image 666000, Loss 3.3653
+Epoch 24, Image 668000, Loss 3.3676
+Epoch 24, Image 670000, Loss 3.3668
+Epoch 24, Image 672000, Loss 3.3652
+Epoch 24, Image 674000, Loss 3.3668
+Epoch 24, Image 676000, Loss 3.3677
+Epoch 24, Image 678000, Loss 3.3668
+Epoch 24, Image 680000, Loss 3.3662
+Epoch 24, Image 682000, Loss 3.3667
+Epoch 24, Image 684000, Loss 3.3656
+Epoch 24, Image 686000, Loss 3.3658
+Epoch 24, Image 688000, Loss 3.3670
+Epoch 24, Image 690000, Loss 3.3670
+Epoch 25, Image 692000, Loss 3.3657
+Epoch 25, Image 694000, Loss 3.3650
+Epoch 25, Image 696000, Loss 3.3665
+Epoch 25, Image 698000, Loss 3.3672
+Epoch 25, Image 700000, Loss 3.3656
+Epoch 25, Image 702000, Loss 3.3661
+Epoch 25, Image 704000, Loss 3.3685
+Epoch 25, Image 706000, Loss 3.3653
+Epoch 25, Image 708000, Loss 3.3668
+Epoch 25, Image 710000, Loss 3.3678
+Epoch 25, Image 712000, Loss 3.3661
+Epoch 25, Image 714000, Loss 3.3651
+Epoch 25, Image 716000, Loss 3.3660
+Epoch 25, Image 718000, Loss 3.3674
+Epoch 26, Image 720000, Loss 3.3669
+Epoch 26, Image 722000, Loss 3.3640
+Epoch 26, Image 724000, Loss 3.3662
+Epoch 26, Image 726000, Loss 3.3674
+Epoch 26, Image 728000, Loss 3.3662
+Epoch 26, Image 730000, Loss 3.3656
+Epoch 26, Image 732000, Loss 3.3673
+Epoch 26, Image 734000, Loss 3.3668
+Epoch 26, Image 736000, Loss 3.3665
+Epoch 26, Image 738000, Loss 3.3660
+Epoch 26, Image 740000, Loss 3.3658
+Epoch 26, Image 742000, Loss 3.3642
+Epoch 26, Image 744000, Loss 3.3648
+Epoch 26, Image 746000, Loss 3.3667
+Epoch 26, Image 748000, Loss 3.3669
+Epoch 27, Image 750000, Loss 3.3641
+Epoch 27, Image 752000, Loss 3.3641
+Epoch 27, Image 754000, Loss 3.3667
+Epoch 27, Image 756000, Loss 3.3665
+Epoch 27, Image 758000, Loss 3.3642
+Epoch 27, Image 760000, Loss 3.3653
+Epoch 27, Image 762000, Loss 3.3671
+Epoch 27, Image 764000, Loss 3.3649
+Epoch 27, Image 766000, Loss 3.3654
+Epoch 27, Image 768000, Loss 3.3657
+Epoch 27, Image 770000, Loss 3.3647
+Epoch 27, Image 772000, Loss 3.3637
+Epoch 27, Image 774000, Loss 3.3656
+Epoch 27, Image 776000, Loss 3.3662
+Epoch 28, Image 778000, Loss 3.3643
+Epoch 28, Image 780000, Loss 3.3631
+Epoch 28, Image 782000, Loss 3.3658
+Epoch 28, Image 784000, Loss 3.3656
+Epoch 28, Image 786000, Loss 3.3648
+Epoch 28, Image 788000, Loss 3.3649
+Epoch 28, Image 790000, Loss 3.3657
+Epoch 28, Image 792000, Loss 3.3655
+Epoch 28, Image 794000, Loss 3.3650
+Epoch 28, Image 796000, Loss 3.3656
+Epoch 28, Image 798000, Loss 3.3644
+Epoch 28, Image 800000, Loss 3.3634
+Epoch 28, Image 802000, Loss 3.3640
+Epoch 28, Image 804000, Loss 3.3645
+Epoch 29, Image 806000, Loss 3.3664
+Epoch 29, Image 808000, Loss 3.3621
+Epoch 29, Image 810000, Loss 3.3641
+Epoch 29, Image 812000, Loss 3.3660
+Epoch 29, Image 814000, Loss 3.3650
+Epoch 29, Image 816000, Loss 3.3636
+Epoch 29, Image 818000, Loss 3.3652
+Epoch 29, Image 820000, Loss 3.3650
+Epoch 29, Image 822000, Loss 3.3637
+Epoch 29, Image 824000, Loss 3.3633
+Epoch 29, Image 826000, Loss 3.3613
+Epoch 29, Image 828000, Loss 3.3624
+Epoch 29, Image 830000, Loss 3.3621
+Epoch 29, Image 832000, Loss 3.3631
+Epoch 29, Image 834000, Loss 3.3631
+Epoch 30, Image 836000, Loss 3.3593
+Epoch 30, Image 838000, Loss 3.3615
+Epoch 30, Image 840000, Loss 3.3627
+Epoch 30, Image 842000, Loss 3.3633
+Epoch 30, Image 844000, Loss 3.3614
+Epoch 30, Image 846000, Loss 3.3618
+Epoch 30, Image 848000, Loss 3.3634
+Epoch 30, Image 850000, Loss 3.3607
+Epoch 30, Image 852000, Loss 3.3607
+Epoch 30, Image 854000, Loss 3.3620
+Epoch 30, Image 856000, Loss 3.3612
+Epoch 30, Image 858000, Loss 3.3597
+Epoch 30, Image 860000, Loss 3.3608
+Epoch 30, Image 862000, Loss 3.3618
+Epoch 31, Image 864000, Loss 3.3594
+Epoch 31, Image 866000, Loss 3.3581
+Epoch 31, Image 868000, Loss 3.3606
+Epoch 31, Image 870000, Loss 3.3616
+Epoch 31, Image 872000, Loss 3.3611
+Epoch 31, Image 874000, Loss 3.3592
+Epoch 31, Image 876000, Loss 3.3611
+Epoch 31, Image 878000, Loss 3.3610
+Epoch 31, Image 880000, Loss 3.3592
+Epoch 31, Image 882000, Loss 3.3593
+Epoch 31, Image 884000, Loss 3.3587
+Epoch 31, Image 886000, Loss 3.3583
+Epoch 31, Image 888000, Loss 3.3587
+Epoch 31, Image 890000, Loss 3.3600
+Epoch 32, Image 892000, Loss 3.3578
+Epoch 32, Image 894000, Loss 3.3561
+Epoch 32, Image 896000, Loss 3.3581
+Epoch 32, Image 898000, Loss 3.3603
+Epoch 32, Image 900000, Loss 3.3598
+Epoch 32, Image 902000, Loss 3.3578
+Epoch 32, Image 904000, Loss 3.3586
+Epoch 32, Image 906000, Loss 3.3598
+Epoch 32, Image 908000, Loss 3.3576
+Epoch 32, Image 910000, Loss 3.3561
+Epoch 32, Image 912000, Loss 3.3572
+Epoch 32, Image 914000, Loss 3.3572
+Epoch 32, Image 916000, Loss 3.3573
+Epoch 32, Image 918000, Loss 3.3579
+Epoch 32, Image 920000, Loss 3.3573
+Epoch 33, Image 922000, Loss 3.3541
+Epoch 33, Image 924000, Loss 3.3559
+Epoch 33, Image 926000, Loss 3.3581
+Epoch 33, Image 928000, Loss 3.3582
+Epoch 33, Image 930000, Loss 3.3569
+Epoch 33, Image 932000, Loss 3.3565
+Epoch 33, Image 934000, Loss 3.3575
+Epoch 33, Image 936000, Loss 3.3560
+Epoch 33, Image 938000, Loss 3.3553
+Epoch 33, Image 940000, Loss 3.3568
+Epoch 33, Image 942000, Loss 3.3556
+Epoch 33, Image 944000, Loss 3.3545
+Epoch 33, Image 946000, Loss 3.3562
+Epoch 33, Image 948000, Loss 3.3562
+Epoch 34, Image 950000, Loss 3.3563
+Epoch 34, Image 952000, Loss 3.3524
+Epoch 34, Image 954000, Loss 3.3564
+Epoch 34, Image 956000, Loss 3.3574
+Epoch 34, Image 958000, Loss 3.3556
+Epoch 34, Image 960000, Loss 3.3559
+Epoch 34, Image 962000, Loss 3.3558
+Epoch 34, Image 964000, Loss 3.3557
+Epoch 34, Image 966000, Loss 3.3546
+Epoch 34, Image 968000, Loss 3.3539
+Epoch 34, Image 970000, Loss 3.3552
+Epoch 34, Image 972000, Loss 3.3536
+Epoch 34, Image 974000, Loss 3.3550
+Epoch 34, Image 976000, Loss 3.3555
+Epoch 34, Image 978000, Loss 3.3555
+Epoch 35, Image 980000, Loss 3.3524
+Epoch 35, Image 982000, Loss 3.3543
+Epoch 35, Image 984000, Loss 3.3561
+Epoch 35, Image 986000, Loss 3.3567
+Epoch 35, Image 988000, Loss 3.3541
+Epoch 35, Image 990000, Loss 3.3546
+Epoch 35, Image 992000, Loss 3.3564
+Epoch 35, Image 994000, Loss 3.3538
+Epoch 35, Image 996000, Loss 3.3527
+Epoch 35, Image 998000, Loss 3.3552
+Epoch 35, Image 1000000, Loss 3.3544
+Epoch 35, Image 1002000, Loss 3.3527
+Epoch 35, Image 1004000, Loss 3.3550
+Epoch 35, Image 1006000, Loss 3.3551
+Epoch 36, Image 1008000, Loss 3.3524
+Epoch 36, Image 1010000, Loss 3.3524
+Epoch 36, Image 1012000, Loss 3.3560
+Epoch 36, Image 1014000, Loss 3.3549
+Epoch 36, Image 1016000, Loss 3.3549
+Epoch 36, Image 1018000, Loss 3.3535
+Epoch 36, Image 1020000, Loss 3.3544
+Epoch 36, Image 1022000, Loss 3.3543
+Epoch 36, Image 1024000, Loss 3.3523
+Epoch 36, Image 1026000, Loss 3.3544
+Epoch 36, Image 1028000, Loss 3.3539
+Epoch 36, Image 1030000, Loss 3.3525
+Epoch 36, Image 1032000, Loss 3.3537
+Epoch 36, Image 1034000, Loss 3.3552
+Epoch 37, Image 1036000, Loss 3.3518
+Epoch 37, Image 1038000, Loss 3.3528
+Epoch 37, Image 1040000, Loss 3.3533
+Epoch 37, Image 1042000, Loss 3.3558
+Epoch 37, Image 1044000, Loss 3.3548
+Epoch 37, Image 1046000, Loss 3.3532
+Epoch 37, Image 1048000, Loss 3.3540
+Epoch 37, Image 1050000, Loss 3.3549
+Epoch 37, Image 1052000, Loss 3.3527
+Epoch 37, Image 1054000, Loss 3.3525
+Epoch 37, Image 1056000, Loss 3.3535
+Epoch 37, Image 1058000, Loss 3.3530
+Epoch 37, Image 1060000, Loss 3.3541
+Epoch 37, Image 1062000, Loss 3.3537
+Epoch 37, Image 1064000, Loss 3.3536
+Epoch 38, Image 1066000, Loss 3.3516
+Epoch 38, Image 1068000, Loss 3.3535
+Epoch 38, Image 1070000, Loss 3.3547
+Epoch 38, Image 1072000, Loss 3.3547
+Epoch 38, Image 1074000, Loss 3.3535
+Epoch 38, Image 1076000, Loss 3.3539
+Epoch 38, Image 1078000, Loss 3.3548
+Epoch 38, Image 1080000, Loss 3.3526
+Epoch 38, Image 1082000, Loss 3.3518
+Epoch 38, Image 1084000, Loss 3.3546
+Epoch 38, Image 1086000, Loss 3.3536
+Epoch 38, Image 1088000, Loss 3.3516
+Epoch 38, Image 1090000, Loss 3.3543
+Epoch 38, Image 1092000, Loss 3.3544
+Epoch 39, Image 1094000, Loss 3.3526
+Epoch 39, Image 1096000, Loss 3.3520
+Epoch 39, Image 1098000, Loss 3.3544
+Epoch 39, Image 1100000, Loss 3.3551
+Epoch 39, Image 1102000, Loss 3.3537
+Epoch 39, Image 1104000, Loss 3.3536
+Epoch 39, Image 1106000, Loss 3.3540
+Epoch 39, Image 1108000, Loss 3.3540
+Epoch 39, Image 1110000, Loss 3.3523
+Epoch 39, Image 1112000, Loss 3.3530
+Epoch 39, Image 1114000, Loss 3.3535
+Epoch 39, Image 1116000, Loss 3.3518
+Epoch 39, Image 1118000, Loss 3.3534
+Epoch 39, Image 1120000, Loss 3.3547
+Epoch 39, Image 1122000, Loss 3.3541
+Epoch 40, Image 1124000, Loss 3.3515
+Epoch 40, Image 1126000, Loss 3.3531
+Epoch 40, Image 1128000, Loss 3.3552
+Epoch 40, Image 1130000, Loss 3.3551
+Epoch 40, Image 1132000, Loss 3.3526
+Epoch 40, Image 1134000, Loss 3.3533
+Epoch 40, Image 1136000, Loss 3.3553
+Epoch 40, Image 1138000, Loss 3.3528
+Epoch 40, Image 1140000, Loss 3.3515
+Epoch 40, Image 1142000, Loss 3.3539
+Epoch 40, Image 1144000, Loss 3.3533
+Epoch 40, Image 1146000, Loss 3.3520
+Epoch 40, Image 1148000, Loss 3.3541
+Epoch 40, Image 1150000, Loss 3.3542
+Epoch 41, Image 1152000, Loss 3.3513
+Epoch 41, Image 1154000, Loss 3.3520
+Epoch 41, Image 1156000, Loss 3.3551
+Epoch 41, Image 1158000, Loss 3.3550
+Epoch 41, Image 1160000, Loss 3.3534
+Epoch 41, Image 1162000, Loss 3.3534
+Epoch 41, Image 1164000, Loss 3.3535
+Epoch 41, Image 1166000, Loss 3.3535
+Epoch 41, Image 1168000, Loss 3.3518
+Epoch 41, Image 1170000, Loss 3.3540
+Epoch 41, Image 1172000, Loss 3.3537
+Epoch 41, Image 1174000, Loss 3.3517
+Epoch 41, Image 1176000, Loss 3.3536
+Epoch 41, Image 1178000, Loss 3.3543
+Epoch 42, Image 1180000, Loss 3.3533
+Epoch 42, Image 1182000, Loss 3.3517
+Epoch 42, Image 1184000, Loss 3.3534
+Epoch 42, Image 1186000, Loss 3.3554
+Epoch 42, Image 1188000, Loss 3.3535
+Epoch 42, Image 1190000, Loss 3.3536
+Epoch 42, Image 1192000, Loss 3.3538
+Epoch 42, Image 1194000, Loss 3.3540
+Epoch 42, Image 1196000, Loss 3.3522
+Epoch 42, Image 1198000, Loss 3.3523
+Epoch 42, Image 1200000, Loss 3.3532
+Epoch 42, Image 1202000, Loss 3.3522
+Epoch 42, Image 1204000, Loss 3.3532
+Epoch 42, Image 1206000, Loss 3.3540
+Epoch 42, Image 1208000, Loss 3.3535
+Epoch 43, Image 1210000, Loss 3.3512
+Epoch 43, Image 1212000, Loss 3.3533
+Epoch 43, Image 1214000, Loss 3.3543
+Epoch 43, Image 1216000, Loss 3.3549
+Epoch 43, Image 1218000, Loss 3.3526
+Epoch 43, Image 1220000, Loss 3.3532
+Epoch 43, Image 1222000, Loss 3.3544
+Epoch 43, Image 1224000, Loss 3.3524
+Epoch 43, Image 1226000, Loss 3.3512
+Epoch 43, Image 1228000, Loss 3.3541
+Epoch 43, Image 1230000, Loss 3.3534
+Epoch 43, Image 1232000, Loss 3.3518
+Epoch 43, Image 1234000, Loss 3.3535
+Epoch 43, Image 1236000, Loss 3.3541
+Epoch 44, Image 1238000, Loss 3.3513
+Epoch 44, Image 1240000, Loss 3.3518
+Epoch 44, Image 1242000, Loss 3.3544
+Epoch 44, Image 1244000, Loss 3.3545
+Epoch 44, Image 1246000, Loss 3.3541
+Epoch 44, Image 1248000, Loss 3.3524
+Epoch 44, Image 1250000, Loss 3.3537
+Epoch 44, Image 1252000, Loss 3.3538
+Epoch 44, Image 1254000, Loss 3.3516
+Epoch 44, Image 1256000, Loss 3.3531
+Epoch 44, Image 1258000, Loss 3.3532
+Epoch 44, Image 1260000, Loss 3.3512
+Epoch 44, Image 1262000, Loss 3.3536
+Epoch 44, Image 1264000, Loss 3.3543
+Epoch 45, Image 1266000, Loss 3.3509
+Epoch 45, Image 1268000, Loss 3.3516
+Epoch 45, Image 1270000, Loss 3.3528
+Epoch 45, Image 1272000, Loss 3.3547
+Epoch 45, Image 1274000, Loss 3.3545
+Epoch 45, Image 1276000, Loss 3.3528
+Epoch 45, Image 1278000, Loss 3.3532
+Epoch 45, Image 1280000, Loss 3.3545
+Epoch 45, Image 1282000, Loss 3.3526
+Epoch 45, Image 1284000, Loss 3.3512
+Epoch 45, Image 1286000, Loss 3.3531
+Epoch 45, Image 1288000, Loss 3.3525
+Epoch 45, Image 1290000, Loss 3.3526
+Epoch 45, Image 1292000, Loss 3.3536
+Epoch 45, Image 1294000, Loss 3.3534
+Epoch 46, Image 1296000, Loss 3.3508
+Epoch 46, Image 1298000, Loss 3.3522
+Epoch 46, Image 1300000, Loss 3.3546
+Epoch 46, Image 1302000, Loss 3.3542
+Epoch 46, Image 1304000, Loss 3.3531
+Epoch 46, Image 1306000, Loss 3.3531
+Epoch 46, Image 1308000, Loss 3.3535
+Epoch 46, Image 1310000, Loss 3.3526
+Epoch 46, Image 1312000, Loss 3.3514
+Epoch 46, Image 1314000, Loss 3.3537
+Epoch 46, Image 1316000, Loss 3.3534
+Epoch 46, Image 1318000, Loss 3.3510
+Epoch 46, Image 1320000, Loss 3.3534
+Epoch 46, Image 1322000, Loss 3.3538
+Epoch 47, Image 1324000, Loss 3.3530
+Epoch 47, Image 1326000, Loss 3.3509
+Epoch 47, Image 1328000, Loss 3.3537
+Epoch 47, Image 1330000, Loss 3.3547
+Epoch 47, Image 1332000, Loss 3.3528
+Epoch 47, Image 1334000, Loss 3.3535
+Epoch 47, Image 1336000, Loss 3.3535
+Epoch 47, Image 1338000, Loss 3.3533
+Epoch 47, Image 1340000, Loss 3.3520
+Epoch 47, Image 1342000, Loss 3.3521
+Epoch 47, Image 1344000, Loss 3.3530
+Epoch 47, Image 1346000, Loss 3.3512
+Epoch 47, Image 1348000, Loss 3.3530
+Epoch 47, Image 1350000, Loss 3.3536
+Epoch 47, Image 1352000, Loss 3.3534
+Epoch 48, Image 1354000, Loss 3.3513
+Epoch 48, Image 1356000, Loss 3.3522
+Epoch 48, Image 1358000, Loss 3.3539
+Epoch 48, Image 1360000, Loss 3.3548
+Epoch 48, Image 1362000, Loss 3.3524
+Epoch 48, Image 1364000, Loss 3.3526
+Epoch 48, Image 1366000, Loss 3.3544
+Epoch 48, Image 1368000, Loss 3.3521
+Epoch 48, Image 1370000, Loss 3.3509
+Epoch 48, Image 1372000, Loss 3.3535
+Epoch 48, Image 1374000, Loss 3.3528
+Epoch 48, Image 1376000, Loss 3.3512
+Epoch 48, Image 1378000, Loss 3.3534
+Epoch 48, Image 1380000, Loss 3.3537
+Epoch 49, Image 1382000, Loss 3.3509
+Epoch 49, Image 1384000, Loss 3.3513
+Epoch 49, Image 1386000, Loss 3.3545
+Epoch 49, Image 1388000, Loss 3.3537
+Epoch 49, Image 1390000, Loss 3.3534
+Epoch 49, Image 1392000, Loss 3.3520
+Epoch 49, Image 1394000, Loss 3.3533
+Epoch 49, Image 1396000, Loss 3.3530
+Epoch 49, Image 1398000, Loss 3.3511
+Epoch 49, Image 1400000, Loss 3.3531
+Epoch 49, Image 1402000, Loss 3.3527
+Epoch 49, Image 1404000, Loss 3.3512
+Epoch 49, Image 1406000, Loss 3.3527
+Epoch 49, Image 1408000, Loss 3.3540
+Epoch 50, Image 1410000, Loss 3.3505
+Epoch 50, Image 1412000, Loss 3.3514
+Epoch 50, Image 1414000, Loss 3.3522
+Epoch 50, Image 1416000, Loss 3.3546
+Epoch 50, Image 1418000, Loss 3.3537
+Epoch 50, Image 1420000, Loss 3.3521
+Epoch 50, Image 1422000, Loss 3.3525
+Epoch 50, Image 1424000, Loss 3.3539
+Epoch 50, Image 1426000, Loss 3.3516
+Epoch 50, Image 1428000, Loss 3.3511
+Epoch 50, Image 1430000, Loss 3.3525
+Epoch 50, Image 1432000, Loss 3.3518
+Epoch 50, Image 1434000, Loss 3.3531
+Epoch 50, Image 1436000, Loss 3.3526
+Epoch 50, Image 1438000, Loss 3.3522
+Epoch 51, Image 1440000, Loss 3.3505
+Epoch 51, Image 1442000, Loss 3.3523
+Epoch 51, Image 1444000, Loss 3.3536
+Epoch 51, Image 1446000, Loss 3.3534
+Epoch 51, Image 1448000, Loss 3.3523
+Epoch 51, Image 1450000, Loss 3.3526
+Epoch 51, Image 1452000, Loss 3.3535
+Epoch 51, Image 1454000, Loss 3.3515
+Epoch 51, Image 1456000, Loss 3.3505
+Epoch 51, Image 1458000, Loss 3.3534
+Epoch 51, Image 1460000, Loss 3.3526
+Epoch 51, Image 1462000, Loss 3.3501
+Epoch 51, Image 1464000, Loss 3.3535
+Epoch 51, Image 1466000, Loss 3.3530
+Epoch 52, Image 1468000, Loss 3.3512
+Epoch 52, Image 1470000, Loss 3.3508
+Epoch 52, Image 1472000, Loss 3.3532
+Epoch 52, Image 1474000, Loss 3.3541
+Epoch 52, Image 1476000, Loss 3.3525
+Epoch 52, Image 1478000, Loss 3.3522
+Epoch 52, Image 1480000, Loss 3.3528
+Epoch 52, Image 1482000, Loss 3.3527
+Epoch 52, Image 1484000, Loss 3.3513
+Epoch 52, Image 1486000, Loss 3.3517
+Epoch 52, Image 1488000, Loss 3.3524
+Epoch 52, Image 1490000, Loss 3.3505
+Epoch 52, Image 1492000, Loss 3.3523
+Epoch 52, Image 1494000, Loss 3.3534
+Epoch 52, Image 1496000, Loss 3.3527
+Epoch 53, Image 1498000, Loss 3.3501
+Epoch 53, Image 1500000, Loss 3.3519
+Epoch 53, Image 1502000, Loss 3.3540
+Epoch 53, Image 1504000, Loss 3.3539
+Epoch 53, Image 1506000, Loss 3.3514
+Epoch 53, Image 1508000, Loss 3.3519
+Epoch 53, Image 1510000, Loss 3.3539
+Epoch 53, Image 1512000, Loss 3.3516
+Epoch 53, Image 1514000, Loss 3.3501
+Epoch 53, Image 1516000, Loss 3.3527
+Epoch 53, Image 1518000, Loss 3.3521
+Epoch 53, Image 1520000, Loss 3.3507
+Epoch 53, Image 1522000, Loss 3.3527
+Epoch 53, Image 1524000, Loss 3.3528
+Epoch 54, Image 1526000, Loss 3.3498
+Epoch 54, Image 1528000, Loss 3.3508
+Epoch 54, Image 1530000, Loss 3.3538
+Epoch 54, Image 1532000, Loss 3.3536
+Epoch 54, Image 1534000, Loss 3.3522
+Epoch 54, Image 1536000, Loss 3.3520
+Epoch 54, Image 1538000, Loss 3.3522
+Epoch 54, Image 1540000, Loss 3.3522
+Epoch 54, Image 1542000, Loss 3.3505
+Epoch 54, Image 1544000, Loss 3.3524
+Epoch 54, Image 1546000, Loss 3.3524
+Epoch 54, Image 1548000, Loss 3.3504
+Epoch 54, Image 1550000, Loss 3.3522
+Epoch 54, Image 1552000, Loss 3.3530
+Epoch 55, Image 1554000, Loss 3.3520
+Epoch 55, Image 1556000, Loss 3.3503
+Epoch 55, Image 1558000, Loss 3.3522
+Epoch 55, Image 1560000, Loss 3.3542
+Epoch 55, Image 1562000, Loss 3.3521
+Epoch 55, Image 1564000, Loss 3.3522
+Epoch 55, Image 1566000, Loss 3.3525
+Epoch 55, Image 1568000, Loss 3.3527
+Epoch 55, Image 1570000, Loss 3.3507
+Epoch 55, Image 1572000, Loss 3.3508
+Epoch 55, Image 1574000, Loss 3.3522
+Epoch 55, Image 1576000, Loss 3.3508
+Epoch 55, Image 1578000, Loss 3.3519
+Epoch 55, Image 1580000, Loss 3.3526
+Epoch 55, Image 1582000, Loss 3.3521
+Epoch 56, Image 1584000, Loss 3.3498
+Epoch 56, Image 1586000, Loss 3.3522
+Epoch 56, Image 1588000, Loss 3.3530
+Epoch 56, Image 1590000, Loss 3.3535
+Epoch 56, Image 1592000, Loss 3.3514
+Epoch 56, Image 1594000, Loss 3.3517
+Epoch 56, Image 1596000, Loss 3.3530
+Epoch 56, Image 1598000, Loss 3.3511
+Epoch 56, Image 1600000, Loss 3.3498
+Epoch 56, Image 1602000, Loss 3.3529
+Epoch 56, Image 1604000, Loss 3.3520
+Epoch 56, Image 1606000, Loss 3.3504
+Epoch 56, Image 1608000, Loss 3.3523
